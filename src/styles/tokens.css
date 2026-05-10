@@ -10,3 +10,40 @@
   --space-3: 0.75rem;
   --space-4: 1rem;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0b0f17;
+    --color-fg: #f3f4f6;
+    --color-primary: #3b82f6;
+    --color-primary-fg: #ffffff;
+    --color-muted: #9ca3af;
+    --color-border: #1f2937;
+  }
+}
+
+html,
+body,
+.theme-light,
+.theme-dark {
+  background: var(--color-bg);
+  color: var(--color-fg);
+}
+
+.theme-light {
+  --color-bg: #ffffff;
+  --color-fg: #111111;
+  --color-primary: #2563eb;
+  --color-primary-fg: #ffffff;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+}
+
+.theme-dark {
+  --color-bg: #0b0f17;
+  --color-fg: #f3f4f6;
+  --color-primary: #3b82f6;
+  --color-primary-fg: #ffffff;
+  --color-muted: #9ca3af;
+  --color-border: #1f2937;
+}
