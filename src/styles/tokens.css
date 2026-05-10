@@ -1,0 +1,12 @@
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #111111;
+  --color-primary: #2563eb;
+  --color-primary-fg: #ffffff;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --radius: 4px;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+}
