@@ -1,0 +1,35 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 600;
+  user-select: none;
+  font-family: inherit;
+}
+
+.avatar--sm {
+  width: 1.75rem;
+  height: 1.75rem;
+  font-size: 0.75rem;
+}
+
+.avatar--md {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 0.95rem;
+}
+
+.avatar--default {
+  background: var(--color-border);
+  color: var(--color-fg);
+}
+
+.avatar--accent {
+  background: var(--color-primary);
+  color: var(--color-primary-fg);
+}
+
+.avatar--bordered {
+  box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 3px var(--color-border);
+}
